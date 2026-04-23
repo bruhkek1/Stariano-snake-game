@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STARIANO - The Ultimate Snake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1 class="neon-title">STARIANO</h1>
+        <div id="score-board">
+            Score: <span id="score">0</span> | HS: <span id="high-score">0</span>
+        </div>
+        <div id="stats-bar">
+            ❤️ Lives: <span id="lives">1</span> | 🛡️ Shields: <span id="shields">0</span>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div id="controls-hint">Use Arrow Keys to Move</div>
+        
+        <div id="mobile-controls">
+            <button class="dpad-btn up" onclick="handleMobileInput('up')">▲</button>
+            <div class="dpad-row">
+                <button class="dpad-btn left" onclick="handleMobileInput('left')">◀</button>
+                <button class="dpad-btn down" onclick="handleMobileInput('down')">▼</button>
+                <button class="dpad-btn right" onclick="handleMobileInput('right')">▶</button>
+            </div>
+        </div>
+
+        <div id="game-over-overlay">
+            <h2>GAME OVER</h2>
+            <p>Your Score: <span id="final-score">0</span></p>
+            <button onclick="resetGame()">Play Again</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
